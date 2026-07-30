@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Para Camila ❤️</title>
+
+
+<style>
+
+body{
+
+margin:0;
+height:100vh;
+background:linear-gradient(#ffb6d9,#ffd6ec);
+font-family:Arial,sans-serif;
+text-align:center;
+overflow:hidden;
+
+}
+
+
+.inicio{
+
+margin-top:150px;
+
+}
+
+
+h1{
+
+color:#ff2f75;
+font-size:45px;
+
+}
+
+
+p{
+
+font-size:18px;
+line-height:1.7;
+
+}
+
+
+button{
+
+background:#ff4d88;
+color:white;
+border:none;
+padding:15px 35px;
+border-radius:30px;
+font-size:20px;
+cursor:pointer;
+
+}
+
+
+button:hover{
+
+transform:scale(1.1);
+
+}
+
+
+
+.carta{
+
+display:none;
+background:white;
+width:70%;
+max-height:70vh;
+overflow:auto;
+margin:auto;
+padding:30px;
+border-radius:25px;
+box-shadow:0 0 30px #ff69a6;
+animation:aparecer 2s;
+
+}
+
+
+
+@keyframes aparecer{
+
+from{
+
+opacity:0;
+transform:scale(.5);
+
+}
+
+to{
+
+opacity:1;
+transform:scale(1);
+
+}
+
+}
+
+
+
+
+.corazon{
+
+position:fixed;
+bottom:-50px;
+font-size:30px;
+animation:subir linear forwards;
+
+}
+
+
+
+@keyframes subir{
+
+
+from{
+
+transform:translateY(0) rotate(0);
+opacity:1;
+
+}
+
+
+to{
+
+transform:translateY(-110vh) rotate(360deg);
+opacity:0;
+
+}
+
+
+}
+
+
+</style>
+
+
+</head>
+
+
+<body>
+
+
+<!-- MUSICA DE FONDO -->
+
+<audio id="musica" loop>
+
+<source src="musica.mp3" type="audio/mpeg">
+
+</audio>
+
+
+
+<div class="inicio" id="inicio">
+
+
+<h1>
+Esto es para ti, Camila ❤️
+</h1>
+
+
+<p>
+Hice algo especial para la persona que más amo 💕
+</p>
+
+
+<button onclick="abrirCarta()">
+
+Abrir Carta 💌
+
+</button>
+
+
+</div>
+
+
+
+
+
+<div class="carta" id="carta">
+
+
+<h2>
+Mi Amor ❤️
+</h2>
+
+
+
+<p>
+
+Hola, mi amor.
+
+<br><br>
+
+No sé cómo explicarte todo lo que siento por ti. A veces quisiera encontrar las palabras perfectas para que supieras cuánto te amo, pero siento que ninguna alcanza para expresar todo lo que llevo en el corazón.
+
+<br><br>
+
+Quiero que sepas que eres la persona que más amo en esta vida y que mi mayor sueño es poder pasar toda mi vida contigo. Desde que llegaste a mi vida, todo se siente diferente. Me haces muy feliz y cada día encuentro una razón más para enamorarme de ti.
+
+<br><br>
+
+Cada vez que estamos en llamada siento una conexión muy bonita contigo. Aunque a veces nos enojemos o tengamos una que otra pelea, siempre terminamos riéndonos o hablando con mucho amor, y esos momentos son los que más valoro.
+
+<br><br>
+
+Si te digo "te amo" tantas veces es porque de verdad me nace hacerlo. No lo digo por costumbre, lo digo porque cada vez que pienso en ti siento la necesidad de recordarte lo importante que eres para mí.
+
+<br><br>
+
+También quiero pedirte perdón por cada error que he cometido. Sé que no soy perfecto, pero intento mejorar cada día porque quiero ser una mejor persona para ti.
+
+<br><br>
+
+Eres mi vida entera. Eres mi princesa, mi niña, mi cachetoncita, mi todo.
+
+<br><br>
+
+Quiero que siempre tengas presente que voy a estar para ti. Para cuidarte, escucharte y apoyarte cuando lo necesites.
+
+<br><br>
+
+Gracias por llegar a mi vida y por hacerme tan feliz. Espero seguir creando muchísimos recuerdos contigo y construir un futuro a tu lado.
+
+<br><br>
+
+Te amo con todo mi corazón mi prinsheshita helmosha, hoy, mañana y siempre. ❤️
+
+</p>
+
+
+</div>
+
+
+
+
+
+<script>
+
+
+function abrirCarta(){
+
+
+document.getElementById("inicio").style.display="none";
+
+
+document.getElementById("carta").style.display="block";
+
+
+
+// ACTIVAR MUSICA 🎵
+
+let musica=document.getElementById("musica");
+
+
+musica.volume=0.35;
+
+
+musica.play();
+
+
+
+
+// CORAZONES ❤️
+
+
+for(let i=0;i<80;i++){
+
+
+let corazon=document.createElement("div");
+
+
+corazon.innerHTML="❤️";
+
+
+corazon.className="corazon";
+
+
+corazon.style.left=Math.random()*100+"vw";
+
+
+corazon.style.animationDuration=(3+Math.random()*5)+"s";
+
+
+document.body.appendChild(corazon);
+
+
+
+setTimeout(()=>{
+
+corazon.remove();
+
+},8000);
+
+
+
+}
+
+
+
+}
+
+
+
+</script>
+
+
+
+</body>
+
+</html>
